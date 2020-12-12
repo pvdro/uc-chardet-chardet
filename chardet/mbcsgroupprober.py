@@ -34,6 +34,7 @@ from .eucjpprober import EUCJPProber
 from .euckrprober import EUCKRProber
 from .euctwprober import EUCTWProber
 from .gb2312prober import GB2312Prober
+from .johabprober import JOHABProber
 from .sjisprober import SJISProber
 from .utf8prober import UTF8Prober
 
@@ -50,5 +51,6 @@ class MBCSGroupProber(CharSetGroupProber):
             CP949Prober(),
             Big5Prober(),
             EUCTWProber(),
+            JOHABProber(),
         ]
         self.reset()
